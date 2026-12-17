@@ -5,7 +5,7 @@
   
   <p><em>Translating complex business requirements into robust, scalable backend architectures.</em></p>
   
-  <a href="https://github.com/Gyginee">
+  <a href="https://github.com/hiimgyn">
     <img src="https://komarev.com/ghpvc/?username=Gyginee&label=Profile%20Views&color=F5C2E7&style=flat-square" alt="Visitors" />
   </a>
 </div>
@@ -73,7 +73,7 @@
 ### 🌐 Let's Connect
 
 <div align="center">
-  <a href="https://hiimgyn.vercel.app/"><img src="https://img.shields.io/badge/Website-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Website" /></a>
+  <a href="https://hiimgyn.cloud/"><img src="https://img.shields.io/badge/Website-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Website" /></a>
   <a href="https://www.linkedin.com/in/hiimgyn/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://discord.gg/qdV2gVhmmg"><img src="https://img.shields.io/badge/Discord-7289DA?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
   <a href="https://www.facebook.com/hiimgyn/"><img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" /></a>
